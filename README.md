@@ -12,9 +12,10 @@ can only show images served from a public https URL.
 | `hidden-elements/` | homebrew secrets (chaos, chromatic, hellfire, physical, sanctified cold, seismic, as-weapon) |
 | `defense-markers/` | resistance / immunity / vulnerability shields |
 | `conditions/` | condition badges for the Defenses tile (the conditions plus exhaustion, magical sleep, disease and magic), each a silhouette on a dark disc inside a ring of the condition's colour |
+| `damage-rune-element/`, `damage-rune-draconic/`, `hidden-runes/` | the alternate giant-rune style, same filenames and colours (sheet setting Glyph Style > Runes; chat cards keep the standard set) |
 | `png/…` | 72px PNG renders of everything above — Roll20's chat image proxy refuses SVG, so chat cards use these |
 
-Open `_contact-sheet.html` in a browser to preview the damage set, and
+Open `_contact-sheet.html` in a browser to preview the damage set, `_runes.html` for the rune style, and
 `_conditions.html` for the condition badges.
 
 ## How the sheet uses this repo
